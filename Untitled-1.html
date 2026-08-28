@@ -1,0 +1,1471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Mouse CPS, Keyboard, Speaker, Webcam & Gamepad Tester | Test Pro</title>
+  <meta name="description" content="Everything you need in one place. Free online mouse test with left click, right click, double click, scroll wheel, CPS, and click speed tests, plus keyboard, speaker, webcam, headphone, and gamepad testing." />
+  <meta name="keywords" content="mouse test, online mouse test, mouse button test, mouse click test, left click test, left mouse button test, right click test, right mouse button test, middle click test, double click test, double click tester, scroll test, scroll wheel test, mouse wheel test, click speed test, CPS test, clicks per second test, mouse CPS test, click tester, keyboard test, speaker test, headphone test, webcam test, gamepad tester" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="author" content="Test Pro" />
+  <meta property="og:title" content="Test Pro — Free Mouse CPS and Device Tests" />
+  <meta property="og:description" content="Test mouse clicks per second, keyboard keys, speakers, headphones, webcam, microphone, gamepad, and internet connection directly in your browser." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Test Pro" />
+  <link rel="alternate" hreflang="en" href="Untitled-1.html" />
+  <link rel="alternate" hreflang="ru" href="test-pro-ru.html" />
+  <link rel="alternate" hreflang="de" href="test-pro-de.html" />
+  <link rel="alternate" hreflang="zh-CN" href="test-pro-zh.html" />
+  <link rel="alternate" hreflang="ko" href="test-pro-ko.html" />
+  <link rel="alternate" hreflang="ar" href="test-pro-ar.html" />
+  <link rel="alternate" hreflang="es" href="test-pro-es.html" />
+  <link rel="alternate" hreflang="uk" href="test-pro-uk.html" />
+  <link rel="alternate" hreflang="x-default" href="Untitled-1.html" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Test Pro",
+      "description": "Free browser-based tests for keyboards, speakers, headphones, webcams, microphones, gamepads, and internet connections.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript and a modern web browser",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "featureList": [
+        "Online keyboard tester and keyboard clicking test",
+        "Speaker and headphone test",
+        "Webcam and microphone test",
+        "Gamepad tester",
+        "Mouse test, mouse click test, and clicks per second test",
+        "Internet connection test"
+      ]
+    }
+  </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How can I test my keyboard online?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Open the Test Keyboard tab and press any physical key. The matching key lights up and shows its browser key code." }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I test my speakers or headphones?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Use the speaker or headphone test to play stereo, left-channel, and right-channel tones directly in your browser." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I test a gamepad in my browser?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Connect a controller, open Test Gamepad, and scan for the gamepad to detect buttons and axes." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I test my webcam and microphone online?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Test Pro uses browser permissions and local WebRTC APIs to check webcam video and microphone input without uploading media." }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I clean a keyboard safely?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Unplug the keyboard, use compressed air for debris, and wipe it with a lightly damp microfiber cloth. Never pour liquid onto it. Use Test Keyboard afterward to check every key." }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I test if my keyboard keys are working?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Open Test Keyboard and press each physical key. The matching key lights up and its browser key code appears below the keyboard." }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is my keyboard typing the wrong letters?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Check your operating system keyboard layout and language settings. Test Pro shows physical browser key codes to help distinguish layout settings from hardware problems." }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I test my speakers if there is no sound?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Open Test Audio / Speaker, confirm the output device and volume, then run the stereo or left/right channel test. Check that the browser tab is not muted." }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I test whether my headphones are working?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Connect your headphones, open Test Headphones, and play stereo, left-channel, and right-channel tones to check both sides." }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is my gamepad not detected on my computer?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Reconnect the controller, try another USB port or Bluetooth pairing, close other controller software, and press a button after opening Test Gamepad." }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I check my internet connection quickly?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Open Test Internet and click Check Connection. Test Pro reports whether the browser is online and measures response time to the page." }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I test my mouse and clicks per second?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Open Test Mouse and click inside the mouse test area. It detects mouse movement, left, middle, and right clicks, scroll wheel input, double-clicks, and calculates clicks per second (CPS) over the last second." }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I test my left and right mouse buttons?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Open Test Mouse and click in the test area. Left-click and right-click indicators light up so you can verify each mouse button." }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I test my mouse scroll wheel?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Open Test Mouse and scroll inside the test area. The up or down direction indicator lights up to confirm scroll wheel input." }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I run a double-click test?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Open Test Mouse and double-click inside the test area. The page reports when a double-click is detected." }
+        }
+      ]
+    }
+  </script>
+
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card-bg: #ffffff;
+      --text-main: #000000;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --primary: #e85d4a;
+      --primary-hover: #c94438;
+      --success: #16a34a;
+      --danger: #dc2626;
+      --nav-bg: #ffffff;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg);
+      color: var(--text-main);
+      font-family: "Century Gothic", CenturyGothic, AppleGothic, sans-serif;
+      font-weight: 400;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Top Navigation Bar */
+    nav {
+      background: var(--nav-bg);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .nav-container {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .nav-actions { display: flex; align-items: center; gap: 16px; }
+    .feedback-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      border: 1px solid #fed7aa;
+      border-radius: 7px;
+      padding: 7px 11px;
+      background: #fff7ed;
+      color: #c2410c;
+      font: 600 0.82rem "Aptos", "Segoe UI", sans-serif;
+      cursor: pointer;
+      transition: box-shadow 0.18s ease, transform 0.18s ease;
+    }
+    .feedback-btn:hover, .feedback-btn:focus-visible { box-shadow: 0 5px 16px rgba(232, 93, 74, 0.22); transform: translateY(-1px); outline: none; }
+    .feedback-icon { width: 18px; height: 18px; }
+    .language-switcher { display: flex; align-items: center; gap: 6px; font-size: 0.74rem; }
+    .language-switcher span { color: var(--text-muted); }
+    .language-switcher select { width: auto; min-width: 92px; padding: 5px 8px; border: 1px solid var(--border); border-radius: 6px; background: #fff; color: var(--text-main); font: 600 0.76rem "Century Gothic", CenturyGothic, sans-serif; cursor: pointer; }
+    .language-switcher select:focus { border-color: var(--primary); outline: 2px solid rgba(232, 93, 74, 0.18); }
+    .logo {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--primary);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .logo-mark {
+      width: 30px;
+      height: 30px;
+      flex: 0 0 30px;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 30px 20px 60px;
+    }
+
+    /* Header */
+    header { text-align: center; margin-bottom: 30px; }
+    h1 {
+      font-size: clamp(1.8rem, 4vw, 2.4rem);
+      font-weight: 800;
+      color: #0f172a;
+      margin-bottom: 8px;
+    }
+    header p {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+      max-width: 650px;
+      margin: 0 auto;
+    }
+    .tagline { color: var(--primary) !important; font-size: 1.15rem !important; font-weight: 700; margin-bottom: 3px !important; }
+
+    /* Mode Navigation Tabs */
+    .tab-bar {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 25px;
+      flex-wrap: wrap;
+    }
+    .tab-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      color: var(--text-main);
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .tab-icon { width: 18px; height: 18px; flex: 0 0 18px; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .tab-btn:hover, .tab-btn:focus-visible { background: #fff7ed; border-color: #f5b19a; box-shadow: 0 8px 16px -8px rgba(232, 93, 74, 0.8); transform: translateY(-1px); outline: none; }
+    .tab-btn.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+
+    /* Main Testing Box */
+    .tool-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+      margin-bottom: 30px;
+    }
+    .tab-content { display: none; }
+    .tab-content.active { display: block; }
+
+    /* Video Frame Viewport */
+    .video-viewport {
+      width: 100%;
+      height: 400px;
+      background: #0f172a;
+      border-radius: 8px;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 18px;
+    }
+    video { width: 100%; height: 100%; object-fit: cover; }
+    video.mirrored { transform: scaleX(-1); }
+    .placeholder-text {
+      color: #94a3b8;
+      text-align: center;
+      padding: 20px;
+    }
+    .telemetry-bar {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      right: 12px;
+      display: flex;
+      justify-content: space-between;
+      pointer-events: none;
+    }
+    .badge {
+      background: rgba(15, 23, 42, 0.85);
+      color: #ffffff;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 4px;
+      display: none;
+    }
+
+    /* Dropdowns & Selectors */
+    .select-wrap { margin-bottom: 16px; }
+    label { font-size: 0.85rem; font-weight: 600; color: var(--text-muted); display: block; margin-bottom: 4px; }
+    select {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      font-size: 0.92rem;
+      color: var(--text-main);
+      outline: none;
+    }
+    select:focus { border-color: var(--primary); }
+
+    /* Action Buttons */
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .btn {
+      background: var(--primary);
+      color: #ffffff;
+      padding: 10px 22px;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border: none;
+      cursor: pointer;
+      transition: background 0.15s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn:hover { background: var(--primary-hover); }
+    .btn-danger { background: var(--danger); }
+    .btn-danger:hover { background: #b91c1c; }
+    .btn-light { background: #f1f5f9; color: var(--text-main); border: 1px solid var(--border); }
+    .btn-light:hover { background: #e2e8f0; }
+
+    /* Device test illustrations */
+    .test-visual {
+      min-height: 170px;
+      display: grid;
+      place-items: center;
+      background: #fff7ed;
+      border: 1px solid #fed7aa;
+      border-radius: 10px;
+      margin-bottom: 18px;
+      color: var(--primary);
+    }
+    .test-visual svg { width: min(100%, 230px); height: 145px; }
+    .test-visual.internet { background: #f0fdf4; border-color: #bbf7d0; color: #16a34a; }
+    .internet-stage { min-height: 235px; background: linear-gradient(145deg, #ecfeff, #f0fdf4 55%, #fefce8); border-color: #99f6e4; overflow: hidden; }
+    .internet-stage svg { width: min(360px, 88%); height: 205px; filter: drop-shadow(0 12px 10px rgba(13, 148, 136, 0.16)); }
+    .internet-stage .signal-pulse { transform-origin: 140px 77px; animation: signal-pulse 2.2s ease-in-out infinite; }
+    .internet-stage .signal-pulse:nth-child(2) { animation-delay: .35s; }
+    .internet-stage .signal-pulse:nth-child(3) { animation-delay: .7s; }
+    @keyframes signal-pulse { 0%, 100% { opacity: .25; transform: scale(.92); } 50% { opacity: 1; transform: scale(1); } }
+    .test-visual.gamepad { background: #fff1f2; border-color: #fecdd3; color: #e11d48; }
+    .test-visual.keyboard { background: #f8fafc; border-color: var(--border); color: #334155; }
+    .headphone-stage { background: linear-gradient(135deg, #fff7ed, #fff1f2); border-color: #fdba74; }
+    .headphone-stage svg { transition: transform 0.25s ease, filter 0.25s ease; }
+    .headphone-stage.playing svg { transform: scale(1.04); filter: drop-shadow(0 0 12px rgba(232, 93, 74, 0.45)); }
+    .headphone-level { height: 8px; width: min(420px, 80%); margin: -8px auto 18px; background: #fed7aa; border-radius: 99px; overflow: hidden; }
+    .headphone-level-fill { width: 8%; height: 100%; background: linear-gradient(90deg, #f59e0b, #e85d4a); border-radius: inherit; transition: width 0.15s ease; }
+    .feedback-dialog { width: min(420px, calc(100% - 32px)); border: 1px solid var(--border); border-radius: 12px; padding: 24px; box-shadow: 0 18px 50px rgba(15, 23, 42, 0.2); }
+    .feedback-dialog::backdrop { background: rgba(15, 23, 42, 0.35); }
+    .feedback-dialog h2 { margin-bottom: 6px; color: var(--text-main); }
+    .feedback-dialog p { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 14px; }
+    .feedback-dialog textarea { width: 100%; min-height: 110px; resize: vertical; border: 1px solid var(--border); border-radius: 7px; padding: 10px; font: inherit; margin-bottom: 12px; }
+    .dialog-actions { display: flex; justify-content: flex-end; gap: 8px; }
+    .status-panel { margin: 16px 0; padding: 14px 16px; background: #f8fafc; border: 1px solid var(--border); border-radius: 8px; }
+    .status-panel strong { color: var(--text-main); }
+    .keyboard { display: grid; gap: 7px; width: min(100%, 900px); margin: 0 auto; }
+    .key-row { display: flex; gap: 6px; justify-content: center; }
+    .key { flex: 1; min-width: 0; height: 42px; border: 1px solid #cbd5e1; border-radius: 6px; background: #f1f5f9; color: #334155; font: 600 0.72rem "Century Gothic", CenturyGothic, AppleGothic, sans-serif; cursor: pointer; user-select: none; transition: background 0.1s, border-color 0.1s, transform 0.05s; }
+    .key.wide-1 { flex: 1.45; }
+    .key.wide-2 { flex: 1.8; }
+    .key.wide-3 { flex: 2.25; }
+    .key.space { flex: 6; }
+    .key.tested { background: #dcfce7; color: #166534; border-color: #86efac; }
+    .mouse-zone { position: relative; min-height: 440px; overflow: hidden; border: 1px solid #fdba74; border-radius: 16px; background: radial-gradient(circle at 50% 43%, #fff7ed 0, #fff1f2 42%, #ffe4e6 100%); cursor: crosshair; display: grid; place-items: center; }
+    .mouse-zone::before { content: "Move, click, and scroll here"; position: absolute; left: 18px; bottom: 14px; color: #c2410c; font-size: 0.82rem; pointer-events: none; }
+    .mouse-device { width: min(225px, 54vw); height: min(275px, 66vw); filter: drop-shadow(0 18px 18px rgba(127, 29, 29, 0.28)); transition: transform 0.16s ease, filter 0.16s ease; pointer-events: none; }
+    .mouse-device.pressed { transform: translateY(5px) scale(0.98); filter: drop-shadow(0 8px 9px rgba(127, 29, 29, 0.28)); }
+    .mouse-shell { fill: #1f2937; stroke: #111827; stroke-width: 6; }
+    .mouse-button { fill: #374151; stroke: #64748b; stroke-width: 2; transition: fill 0.12s ease, filter 0.12s ease; }
+    .mouse-button.left-active, .mouse-button.right-active { fill: #e85d4a; filter: drop-shadow(0 0 12px rgba(232, 93, 74, 0.9)); }
+    .mouse-seam { fill: none; stroke: #f59e0b; stroke-width: 3; stroke-linecap: round; }
+    .mouse-wheel { fill: #f59e0b; stroke: #fff7ed; stroke-width: 3; transition: transform 0.18s ease, filter 0.18s ease; transform-origin: 140px 92px; }
+    .mouse-wheel.spinning { transform: scaleY(0.7); filter: drop-shadow(0 0 8px rgba(245, 158, 11, 0.8)); }
+    .mouse-wheel-line { fill: none; stroke: #fff; stroke-width: 4; stroke-linecap: round; }
+    .mouse-glow-line { fill: none; stroke: #f59e0b; stroke-width: 7; stroke-linecap: round; opacity: 0.45; transition: opacity 0.16s ease; }
+    .mouse-device.pressed .mouse-glow-line { opacity: 1; }
+    .mouse-cursor { position: absolute; width: 18px; height: 18px; border: 3px solid #fff; border-radius: 50%; background: var(--primary); box-shadow: 0 0 0 4px rgba(232, 93, 74, 0.2), 0 4px 12px rgba(15, 23, 42, 0.18); transform: translate(-50%, -50%); pointer-events: none; opacity: 0; transition: opacity 0.12s ease; }
+    .mouse-cursor.visible { opacity: 1; }
+    .mouse-stats { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin: 16px 0; }
+    .mouse-stat { padding: 12px; text-align: center; border: 1px solid var(--border); border-radius: 8px; background: #f8fafc; }
+    .mouse-stat strong { display: block; color: var(--text-main); font-size: 1.1rem; }
+    .mouse-stat span { color: var(--text-muted); font-size: 0.76rem; }
+    .mouse-buttons { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+    .mouse-button-state { min-width: 90px; padding: 9px 12px; border: 1px solid var(--border); border-radius: 7px; background: #fff; color: var(--text-muted); text-align: center; font-size: 0.85rem; transition: background 0.12s ease, color 0.12s ease; }
+    .mouse-button-state.active { background: var(--primary); border-color: var(--primary); color: #fff; }
+    .scroll-indicator { position: absolute; inset: 0; pointer-events: none; opacity: 0.55; transition: opacity 0.15s ease; }
+    .scroll-arrow { position: absolute; left: 50%; transform: translateX(-50%); display: grid; place-items: center; width: 42px; height: 42px; border: 2px solid #fdba74; border-radius: 50%; background: rgba(255,255,255,0.86); color: #c2410c; font-size: 1.45rem; font-weight: 700; transition: background 0.15s ease, box-shadow 0.15s ease, color 0.15s ease; }
+    .scroll-arrow:first-child { top: 18px; }
+    .scroll-arrow:last-child { bottom: 18px; }
+    .scroll-arrow.active { opacity: 1; background: var(--primary); border-color: var(--primary); color: #fff; box-shadow: 0 0 12px rgba(232, 93, 74, 0.45); }
+    @media (max-width: 600px) { .mouse-stats { grid-template-columns: repeat(2, 1fr); } .mouse-zone { min-height: 290px; } }
+    .key.active { background: var(--primary) !important; color: #ffffff !important; border-color: var(--primary-hover) !important; transform: translateY(2px); box-shadow: 0 0 10px rgba(232, 93, 74, 0.4); }
+    .device-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 18px; }
+    .metric { padding: 14px; background: #f8fafc; border: 1px solid var(--border); border-radius: 8px; }
+    .metric span { display: block; color: var(--text-muted); font-size: 0.8rem; }
+    .metric strong { font-size: 1.15rem; }
+    .metric strong.status-searching, .metric strong.speed-medium { color: #ca8a04; }
+    .metric strong.status-online, .metric strong.speed-good { color: #16a34a; }
+    .metric strong.status-offline, .metric strong.speed-low { color: #dc2626; }
+    @media (max-width: 600px) { .keyboard { gap: 3px; } .key-row { gap: 3px; } .key { height: 34px; padding: 0 3px; font-size: 0.58rem; } .device-grid { grid-template-columns: 1fr; } }
+
+    /* Audio Meter & Canvas */
+    .meter-container {
+      height: 24px;
+      background: #e2e8f0;
+      border-radius: 6px;
+      overflow: hidden;
+      margin: 16px 0;
+      border: 1px solid #cbd5e1;
+    }
+    .meter-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--success);
+      transition: width 0.05s ease;
+    }
+    .oscilloscope-box {
+      width: 100%;
+      height: 120px;
+      background: #0f172a;
+      border-radius: 8px;
+      margin-bottom: 16px;
+      overflow: hidden;
+    }
+    #mic-canvas { width: 100%; height: 100%; }
+
+    /* Speaker Test Boxes */
+    .speaker-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+    .speaker-card {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 20px;
+      text-align: center;
+      transition: all 0.15s ease;
+    }
+    .speaker-card.active {
+      border-color: var(--primary);
+      background: #eff6ff;
+    }
+    .speaker-card h3 { font-size: 1.1rem; color: #0f172a; margin-bottom: 4px; }
+    .speaker-card p { font-size: 0.85rem; color: var(--text-muted); }
+
+    /* Content & Knowledge Base Section */
+    .content-section {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 36px 30px;
+      margin-bottom: 24px;
+    }
+    .content-section h2 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 14px;
+    }
+    .content-section h3 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin: 24px 0 10px;
+    }
+    .content-section p, .content-section li {
+      color: #475569;
+      font-size: 0.98rem;
+      margin-bottom: 12px;
+      line-height: 1.7;
+    }
+    .content-section ul, .content-section ol { padding-left: 24px; margin-bottom: 16px; }
+
+    /* Accordion FAQ */
+    .faq-list { margin-top: 10px; }
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+      padding: 16px 0;
+    }
+    .faq-item:last-child { border-bottom: none; }
+    .faq-q {
+      font-weight: 600;
+      color: #0f172a;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 1rem;
+    }
+    .faq-a {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+      margin-top: 8px;
+      display: none;
+      line-height: 1.6;
+    }
+    .faq-item.open .faq-a { display: block; }
+    .faq-item.open .faq-icon { transform: rotate(45deg); color: var(--primary); }
+    .faq-icon { font-size: 1.2rem; transition: transform 0.2s ease; font-weight: 700; }
+
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      padding: 30px 0;
+      border-top: 1px solid var(--border);
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Simple Navigation Bar -->
+  <nav>
+    <div class="nav-container">
+      <a href="#" class="logo" aria-label="Test Pro home">
+        <svg class="logo-mark" viewBox="0 0 30 30" role="img" aria-label="Test Pro logo">
+          <circle cx="15" cy="15" r="13" fill="none" stroke="#000" stroke-width="2" />
+          <text x="15" y="15.5" text-anchor="middle" dominant-baseline="central" fill="#f59e0b" font-family="Century Gothic, sans-serif" font-size="12" font-weight="800" letter-spacing="-.4">TP</text>
+        </svg>
+        <span>Test Pro</span>
+      </a>
+      <div class="nav-actions">
+        <div style="font-size: 0.85rem; color: var(--text-muted);">Free Browser Utility</div>
+        <div class="language-switcher" aria-label="Language selector">
+          <span aria-hidden="true">Language</span>
+          <select id="language-select" aria-label="Choose language">
+            <option value="Untitled-1.html">English</option>
+            <option value="ru">Русский</option>
+            <option value="de">Deutsch</option>
+            <option value="zh">中文</option>
+            <option value="ko">한국어</option>
+            <option value="ar">العربية</option>
+            <option value="es">Español</option>
+            <option value="uk">Українська</option>
+          </select>
+        </div>
+        <button id="feedback-open" class="feedback-btn" type="button" aria-haspopup="dialog">
+          <svg class="feedback-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 5.5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-7l-4.5 3v-3H5a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2Z"/><path d="M8 11h.01M12 11h.01M16 11h.01" stroke-width="3" stroke-linecap="round"/></svg>
+          Feedback
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+    <header>
+      <h1>Test Pro</h1>
+      <p class="tagline">Everything you need in one place</p>
+      <p>Check every part of your setup in seconds. Fast, private, and entirely in your browser.</p>
+    </header>
+
+    <!-- Navigation Tabs -->
+    <div class="tab-bar">
+      <button class="tab-btn active" data-tab="webcam-tab"><svg class="tab-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="3"/><circle cx="12" cy="12.5" r="3.5"/><path d="M8 6 9.5 3h5L16 6"/></svg>Test Webcam</button>
+      <button class="tab-btn" data-tab="mic-tab"><svg class="tab-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="3" width="8" height="12" rx="4"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M8 21h8"/></svg>Test Microphone</button>
+      <button class="tab-btn" data-tab="speaker-tab"><svg class="tab-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10h4l5-4v12l-5-4H4zM17 9a4 4 0 0 1 0 6M19.5 6.5a8 8 0 0 1 0 11"/></svg>Test Audio / Speaker</button>
+      <button class="tab-btn" data-tab="headphone-tab"><svg class="tab-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2M4 14h3v6H5a1 1 0 0 1-1-1zM20 14h-3v6h2a1 1 0 0 0 1-1z"/></svg>Test Headphones</button>
+      <button class="tab-btn" data-tab="internet-tab"><svg class="tab-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>Test Internet</button>
+      <button class="tab-btn" data-tab="gamepad-tab"><svg class="tab-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8h10c3 0 5 3 5 7v2a2 2 0 0 1-3.5 1.3L16 16H8l-2.5 2.3A2 2 0 0 1 2 17v-2c0-4 2-7 5-7Z"/><path d="M7 11v4M5 13h4M17 12h.01M19 14h.01"/></svg>Test Gamepad</button>
+      <button class="tab-btn" data-tab="keyboard-tab"><svg class="tab-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M6 10h.01M9 10h.01M12 10h.01M15 10h.01M18 10h.01M6 14h.01M9 14h6M17 14h1"/></svg>Test Keyboard</button>
+      <button class="tab-btn" data-tab="mouse-tab"><svg class="tab-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a7 7 0 0 0-7 7v5a7 7 0 0 0 14 0v-5a7 7 0 0 0-7-7Z"/><path d="M12 3v7M5 10h14M12 6v2"/></svg>Test Mouse</button>
+    </div>
+
+    <!-- MAIN TOOL CONTAINER -->
+    <div class="tool-card">
+
+      <!-- 1. WEBCAM TESTING TAB -->
+      <div id="webcam-tab" class="tab-content active">
+        <div class="select-wrap">
+          <label for="camera-select">Choose Camera:</label>
+          <select id="camera-select"><option value="">Default Camera</option></select>
+        </div>
+
+        <div class="video-viewport">
+          <div class="telemetry-bar">
+            <div id="badge-res" class="badge">Resolution: --</div>
+            <div id="badge-fps" class="badge">FPS: --</div>
+          </div>
+          <div id="cam-placeholder" class="placeholder-text">
+            <p style="font-size: 1.1rem; font-weight: 600; color: #f8fafc; margin-bottom: 6px;">Webcam is turned off</p>
+            <span>Click "Test My Cam" below to check video quality, frame rate, and resolution.</span>
+          </div>
+          <video id="webcam" class="mirrored" autoplay playsinline muted style="display:none;"></video>
+        </div>
+
+        <div class="btn-row">
+          <button id="start-cam" class="btn">Test My Cam</button>
+          <button id="stop-cam" class="btn btn-danger" style="display:none;">Stop Webcam</button>
+          <button id="mirror-cam" class="btn btn-light" style="display:none;">Mirror Video</button>
+          <button id="snap-cam" class="btn btn-light" style="display:none;">Take Photo</button>
+          <span id="cam-msg" style="font-size: 0.85rem; color: var(--text-muted); margin-left: 6px;">Click the button and allow browser permission.</span>
+        </div>
+      </div>
+
+      <!-- 2. MICROPHONE TESTING TAB -->
+      <div id="mic-tab" class="tab-content">
+        <div class="select-wrap">
+          <label for="mic-select">Choose Microphone:</label>
+          <select id="mic-select"><option value="">Default Microphone</option></select>
+        </div>
+
+        <div class="oscilloscope-box">
+          <canvas id="mic-canvas"></canvas>
+        </div>
+
+        <div class="meter-container">
+          <div id="meter-fill" class="meter-fill"></div>
+        </div>
+
+        <div class="btn-row">
+          <button id="start-mic" class="btn">Check Microphone</button>
+          <button id="stop-mic" class="btn btn-danger" style="display:none;">Stop Microphone</button>
+          <button id="echo-mic" class="btn btn-light">5-Second Playback Check</button>
+          <span id="mic-msg" style="font-size: 0.85rem; color: var(--text-muted); margin-left: 6px;">Speak into your microphone to verify volume levels.</span>
+        </div>
+      </div>
+
+      <!-- 3. SPEAKER TESTING TAB -->
+      <div id="speaker-tab" class="tab-content">
+        <div class="speaker-grid">
+          <div id="card-left" class="speaker-card">
+            <h3>Left Channel</h3>
+            <p>Tests left ear headphone or speaker</p>
+          </div>
+          <div id="card-right" class="speaker-card">
+            <h3>Right Channel</h3>
+            <p>Tests right ear headphone or speaker</p>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button id="play-stereo" class="btn btn-light">Test Both (Stereo)</button>
+          <button id="play-left" class="btn btn-light">Test Left Ear</button>
+          <button id="play-right" class="btn btn-light">Test Right Ear</button>
+          <button id="play-sweep" class="btn btn-light">Frequency Sweep</button>
+        </div>
+        <p id="speaker-msg" style="font-size: 0.85rem; color: var(--text-muted); margin-top: 14px;">Select an option to test channel separation and sound drivers.</p>
+      </div>
+
+      <div id="headphone-tab" class="tab-content">
+        <div id="headphone-stage" class="test-visual headphone-stage" aria-label="Responsive headphones illustration">
+          <svg viewBox="0 0 280 150" role="img"><path d="M62 86V72a78 78 0 0 1 156 0v14" fill="none" stroke="#e85d4a" stroke-width="13" stroke-linecap="round"/><rect x="45" y="76" width="38" height="54" rx="15" fill="#f59e0b"/><rect x="197" y="76" width="38" height="54" rx="15" fill="#f59e0b"/><path d="M83 103h24M197 103h-24" stroke="#fff" stroke-width="6" stroke-linecap="round"/><circle cx="140" cy="70" r="5" fill="#e85d4a"/></svg>
+        </div>
+        <div class="headphone-level" aria-label="Headphone playback level"><div id="headphone-level-fill" class="headphone-level-fill"></div></div>
+        <div class="btn-row"><button id="headphone-test" class="btn">Play Headphone Test</button><button id="headphone-left" class="btn btn-light">Left Channel</button><button id="headphone-right" class="btn btn-light">Right Channel</button><span id="headphone-msg" style="font-size:0.85rem;color:var(--text-muted);margin-left:6px;">Listen for a clear tone in both ears.</span></div>
+      </div>
+
+      <div id="internet-tab" class="tab-content">
+        <div class="test-visual internet-stage" aria-label="Live internet connection illustration">
+          <svg viewBox="0 0 280 205" role="img" aria-label="Router with wireless signal">
+            <rect x="70" y="137" width="140" height="34" rx="10" fill="#0f766e" />
+            <path d="M93 137V111M187 137v-26" stroke="#115e59" stroke-width="7" stroke-linecap="round" />
+            <circle cx="104" cy="154" r="4" fill="#fef08a" /><circle cx="121" cy="154" r="4" fill="#86efac" /><path d="M145 154h45" stroke="#ccfbf1" stroke-width="4" stroke-linecap="round" />
+            <path class="signal-pulse" d="M106 108a48 48 0 0 1 68 0" fill="none" stroke="#14b8a6" stroke-width="9" stroke-linecap="round" />
+            <path class="signal-pulse" d="M88 86a74 74 0 0 1 104 0" fill="none" stroke="#2dd4bf" stroke-width="8" stroke-linecap="round" />
+            <path class="signal-pulse" d="M68 62a103 103 0 0 1 144 0" fill="none" stroke="#99f6e4" stroke-width="7" stroke-linecap="round" />
+            <circle cx="140" cy="120" r="7" fill="#f59e0b" />
+          </svg>
+        </div>
+        <div class="device-grid"><div class="metric"><span>Connection</span><strong id="internet-status">Ready to test</strong></div><div class="metric"><span>Response time</span><strong id="internet-latency">--</strong></div><div class="metric"><span>Download estimate</span><strong id="internet-speed">--</strong></div><div class="metric"><span>Upload estimate</span><strong id="internet-upload">--</strong></div></div>
+        <div class="btn-row"><button id="internet-test" class="btn">Run Internet Test</button><span id="internet-msg" style="font-size:0.85rem;color:var(--text-muted);margin-left:6px;">Checks connectivity and response time.</span></div>
+      </div>
+
+      <div id="gamepad-tab" class="tab-content">
+        <div class="test-visual gamepad" aria-label="Gamepad illustration">
+          <svg viewBox="0 0 240 150" role="img"><path d="M52 66c8-25 26-31 44-22l24 12 24-12c18-9 36-3 44 22l13 43c4 15-15 23-24 10l-16-23H79l-16 23c-9 13-28 5-24-10l13-43Z" fill="currentColor"/><path d="M78 66v28M64 80h28M157 72h1M176 88h1" stroke="#fff1f2" stroke-width="7" stroke-linecap="round"/></svg>
+        </div>
+        <div class="status-panel"><strong id="gamepad-status">No gamepad detected</strong><div id="gamepad-details" style="color:var(--text-muted);font-size:0.88rem;margin-top:4px;">Connect a controller, then press any button.</div></div>
+        <div class="btn-row"><button id="gamepad-refresh" class="btn">Refresh Gamepads</button><span id="gamepad-msg" style="font-size:0.85rem;color:var(--text-muted);margin-left:6px;">Live button input will appear here.</span></div>
+      </div>
+
+      <div id="keyboard-tab" class="tab-content">
+        <div class="test-visual keyboard" aria-label="Keyboard illustration">
+          <div class="keyboard" id="keyboard-visual">
+            <div class="key-row"><div class="key" data-code="Escape">Esc</div><div class="key" data-code="F1">F1</div><div class="key" data-code="F2">F2</div><div class="key" data-code="F3">F3</div><div class="key" data-code="F4">F4</div><div class="key" data-code="F5">F5</div><div class="key" data-code="F6">F6</div><div class="key" data-code="F7">F7</div><div class="key" data-code="F8">F8</div><div class="key" data-code="F9">F9</div><div class="key" data-code="F10">F10</div><div class="key" data-code="F11">F11</div><div class="key" data-code="F12">F12</div></div>
+            <div class="key-row"><div class="key" data-code="Backquote">`</div><div class="key" data-code="Digit1">1</div><div class="key" data-code="Digit2">2</div><div class="key" data-code="Digit3">3</div><div class="key" data-code="Digit4">4</div><div class="key" data-code="Digit5">5</div><div class="key" data-code="Digit6">6</div><div class="key" data-code="Digit7">7</div><div class="key" data-code="Digit8">8</div><div class="key" data-code="Digit9">9</div><div class="key" data-code="Digit0">0</div><div class="key" data-code="Minus">-</div><div class="key" data-code="Equal">=</div><div class="key wide-2" data-code="Backspace">Backspace</div></div>
+            <div class="key-row"><div class="key wide-1" data-code="Tab">Tab</div><div class="key" data-code="KeyQ">Q</div><div class="key" data-code="KeyW">W</div><div class="key" data-code="KeyE">E</div><div class="key" data-code="KeyR">R</div><div class="key" data-code="KeyT">T</div><div class="key" data-code="KeyY">Y</div><div class="key" data-code="KeyU">U</div><div class="key" data-code="KeyI">I</div><div class="key" data-code="KeyO">O</div><div class="key" data-code="KeyP">P</div><div class="key" data-code="BracketLeft">[</div><div class="key" data-code="BracketRight">]</div><div class="key wide-1" data-code="Backslash">\</div></div>
+            <div class="key-row"><div class="key wide-2" data-code="CapsLock">Caps</div><div class="key" data-code="KeyA">A</div><div class="key" data-code="KeyS">S</div><div class="key" data-code="KeyD">D</div><div class="key" data-code="KeyF">F</div><div class="key" data-code="KeyG">G</div><div class="key" data-code="KeyH">H</div><div class="key" data-code="KeyJ">J</div><div class="key" data-code="KeyK">K</div><div class="key" data-code="KeyL">L</div><div class="key" data-code="Semicolon">;</div><div class="key" data-code="Quote">'</div><div class="key wide-2" data-code="Enter">Enter</div></div>
+            <div class="key-row"><div class="key wide-3" data-code="ShiftLeft">Shift</div><div class="key" data-code="KeyZ">Z</div><div class="key" data-code="KeyX">X</div><div class="key" data-code="KeyC">C</div><div class="key" data-code="KeyV">V</div><div class="key" data-code="KeyB">B</div><div class="key" data-code="KeyN">N</div><div class="key" data-code="KeyM">M</div><div class="key" data-code="Comma">,</div><div class="key" data-code="Period">.</div><div class="key" data-code="Slash">/</div><div class="key wide-3" data-code="ShiftRight">Shift</div></div>
+            <div class="key-row"><div class="key wide-1" data-code="ControlLeft">Ctrl</div><div class="key wide-1" data-code="AltLeft">Alt</div><div class="key space" data-code="Space">Space</div><div class="key wide-1" data-code="AltRight">Alt</div><div class="key wide-1" data-code="ControlRight">Ctrl</div></div>
+          </div>
+        </div>
+        <div class="status-panel">Last Key Pressed: <strong id="last-key" style="color:var(--primary);">None</strong> | Code: <span id="last-code">--</span></div>
+      </div>
+
+      <div id="mouse-tab" class="tab-content">
+        <div id="mouse-zone" class="mouse-zone" aria-label="Interactive mouse and clicks per second test">
+          <svg class="mouse-device" viewBox="0 0 280 320" role="img" aria-label="Interactive computer mouse">
+            <path class="mouse-shell" d="M140 18C82 18 47 65 47 132v58c0 67 35 112 93 112s93-45 93-112v-58C233 65 198 18 140 18Z" />
+            <path id="mouse-left-surface" class="mouse-button" d="M52 125h88V26C88 27 55 67 52 125Z" />
+            <path id="mouse-right-surface" class="mouse-button" d="M140 26v99h88c-3-58-36-98-88-99Z" />
+            <path class="mouse-seam" d="M140 22v104" />
+            <path class="mouse-seam" d="M48 125h184" />
+            <rect id="mouse-wheel" class="mouse-wheel" x="128" y="63" width="24" height="58" rx="12" />
+            <path class="mouse-wheel-line" d="M140 77v27" />
+            <path class="mouse-glow-line" d="M91 196c9 42 27 63 49 63s40-21 49-63" />
+          </svg>
+          <div id="mouse-cursor" class="mouse-cursor"></div>
+          <div class="scroll-indicator" aria-label="Scroll direction"><span id="scroll-up" class="scroll-arrow">↑</span><span id="scroll-down" class="scroll-arrow">↓</span></div>
+        </div>
+        <div class="mouse-stats">
+          <div class="mouse-stat"><strong id="mouse-x">--</strong><span>X position</span></div>
+          <div class="mouse-stat"><strong id="mouse-y">--</strong><span>Y position</span></div>
+          <div class="mouse-stat"><strong id="left-clicks">0</strong><span>Left clicks</span></div>
+          <div class="mouse-stat"><strong id="right-clicks">0</strong><span>Right clicks</span></div>
+          <div class="mouse-stat"><strong id="mouse-cps">0.0</strong><span>Clicks per second</span></div>
+        </div>
+        <div class="mouse-buttons"><div id="mouse-left" class="mouse-button-state">Left button</div><div id="mouse-middle" class="mouse-button-state">Middle button</div><div id="mouse-right" class="mouse-button-state">Right button</div></div>
+        <p id="mouse-msg" class="test-status">Move, click, scroll, and right-click inside the test area to check your mouse.</p>
+      </div>
+
+    </div>
+
+    <!-- INFORMATION AND SEO ARTICLES -->
+    <div class="content-section">
+      <h2>Free Online Keyboard, Speaker, Webcam and Gamepad Tester</h2>
+      <p>Test Pro is a free online device tester for checking keyboard keys, speakers, headphones, webcam, microphone, gamepad, and internet connection. Every test runs in your browser, making it quick and private.</p>
+      
+      <p>Use the online keyboard tester or keyboard clicking test to check every physical key. You can also run a speaker test, headphone test, webcam test, microphone test, gamepad tester, or internet response test before a meeting, class, game, or call.</p>
+
+      <h3>Online Keyboard and Keyboard Clicking Test:</h3>
+      <ol>
+        <li>Open the <strong>Test Keyboard</strong> tab and press any key on your physical keyboard.</li>
+        <li>The matching key lights up and shows its browser key code immediately.</li>
+        <li>Use this keyboard test to find stuck, unresponsive, or incorrectly detected keys.</li>
+      </ol>
+
+      <h3>Speaker and Headphone Test:</h3>
+      <p>Run the speaker test or headphone test to check stereo channels and confirm that sound plays clearly from the left and right sides.</p>
+
+      <h3>Mouse Test and Clicks Per Second Test:</h3>
+      <p>Use the online mouse test to check movement, left click, right click, middle click, double click, and scroll wheel input. This left click test and right click test show whether each button responds. The scroll test confirms wheel direction, while the CPS test counts your left clicks during the last second for gaming and everyday use.</p>
+
+      <h3>How to Check Your Webcam:</h3>
+      <ol>
+        <li>Click the <strong>Test My Cam</strong> button above.</li>
+        <li>When your web browser displays a permission prompt, select <strong>"Allow"</strong>.</li>
+        <li>If your camera is functioning, the live video feed will immediately display along with detected resolution and FPS (Frames Per Second).</li>
+      </ol>
+
+      <h3>How to Check Your Microphone:</h3>
+      <ol>
+        <li>Switch to the <strong>Test Microphone</strong> tab and click <strong>Check Microphone</strong>.</li>
+        <li>Speak normally into your headset or built-in microphone.</li>
+        <li>If the volume bar moves and the live waveform reacts, your audio input is capturing sound properly.</li>
+      </ol>
+
+      <h3>Gamepad, Webcam, and Internet Tests:</h3>
+      <p>The gamepad tester detects connected controllers and live button input. The webcam test checks camera video, resolution, and FPS, while the internet test checks browser connectivity and response time.</p>
+
+      <h3>Troubleshooting: Why Is My Webcam or Mic Not Working?</h3>
+      <ul>
+        <li><strong>Browser Permission Denied:</strong> If you accidentally clicked "Block", look at the left side of your browser URL address bar, click the padlock or site settings icon, change permissions to "Allow", and reload the page.</li>
+        <li><strong>Camera in Use by Another Application:</strong> Close any other programs (such as Zoom, Teams, OBS Studio, or Skype) that might have exclusive access to your camera sensor.</li>
+        <li><strong>Operating System Privacy Settings:</strong> On Windows 10/11 or macOS, check your OS Privacy & Security settings to ensure desktop apps are permitted to access camera and microphone inputs.</li>
+      </ul>
+    </div>
+
+    <!-- FREQUENTLY ASKED QUESTIONS (FAQ) -->
+    <div class="content-section">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-list">
+        
+        <div class="faq-item">
+          <div class="faq-q"><span>Is my camera or voice recorded or sent to any server?</span><span class="faq-icon">+</span></div>
+          <div class="faq-a">No. All diagnostic operations run locally in your web browser via standard HTML5 and WebRTC APIs. No audio or video data is ever stored, sent, or uploaded over the internet.</div>
+        </div>
+
+        <div class="faq-row faq-item">
+          <div class="faq-q"><span>Why is my webcam FPS lower than expected?</span><span class="faq-icon">+</span></div>
+          <div class="faq-a">Most webcams automatically lower their frame rate in low-light conditions to let more light into the sensor. Increasing your room lighting will restore standard 30 or 60 FPS performance.</div>
+        </div>
+
+        <div class="faq-row faq-item">
+          <div class="faq-q"><span>Does this test work on mobile devices?</span><span class="faq-icon">+</span></div>
+          <div class="faq-a">Yes. This tool works on all modern mobile browsers, including Safari on iOS (iPhone/iPad) and Chrome on Android devices.</div>
+        </div>
+
+        <div class="faq-row faq-item">
+          <div class="faq-q"><span>Why do I hear sound in both ears during an isolated channel test?</span><span class="faq-icon">+</span></div>
+          <div class="faq-a">If selecting the left or right ear test outputs sound on both sides, your system's accessibility settings likely have "Mono Audio" enabled, which combines stereo channels.</div>
+        </div>
+
+        <div class="faq-row faq-item">
+          <div class="faq-q"><span>How do I clean a keyboard safely?</span><span class="faq-icon">+</span></div>
+          <div class="faq-a">Unplug the keyboard or turn it off first. Shake out loose debris, use short bursts of compressed air between the keys, and wipe the surfaces with a lightly damp microfiber cloth. Never pour liquid onto a keyboard. After it is dry, use the Test Keyboard tab to check every key.</div>
+        </div>
+
+        <div class="faq-row faq-item">
+          <div class="faq-q"><span>How can I test if my keyboard keys are working?</span><span class="faq-icon">+</span></div>
+          <div class="faq-a">Open Test Keyboard and press each key on your physical keyboard. The matching key lights up and its browser key code appears below the keyboard. A key that never lights up may be disconnected, stuck, or faulty.</div>
+        </div>
+
+        <div class="faq-row faq-item">
+          <div class="faq-q"><span>Why is my keyboard typing the wrong letters?</span><span class="faq-icon">+</span></div>
+          <div class="faq-a">Check your operating system keyboard layout and language settings first. Test Pro shows the physical browser key code, which helps distinguish a layout setting problem from a hardware problem.</div>
+        </div>
+
+        <div class="faq-row faq-item">
+          <div class="faq-q"><span>How do I test my speakers if there is no sound?</span><span class="faq-icon">+</span></div>
+          <div class="faq-a">Open Test Audio / Speaker, confirm the correct output device and volume, then run the stereo or left/right channel test. Also check that the browser tab and operating system are not muted.</div>
+        </div>
+
+        <div class="faq-row faq-item">
+          <div class="faq-q"><span>How do I test whether my headphones are working?</span><span class="faq-icon">+</span></div>
+          <div class="faq-a">Connect your headphones, open Test Headphones, and play the stereo, left-channel, and right-channel tones. If one side is silent, check the plug, balance settings, and headphone connection.</div>
+        </div>
+
+        <div class="faq-row faq-item">
+          <div class="faq-q"><span>Why is my gamepad not detected on my computer?</span><span class="faq-icon">+</span></div>
+          <div class="faq-a">Reconnect the controller, try another USB port or Bluetooth pairing, close other controller software, and select Test Gamepad. Some browsers require the user to press a controller button before the gamepad becomes available.</div>
+        </div>
+
+        <div class="faq-row faq-item">
+          <div class="faq-q"><span>How do I test my webcam before a video call?</span><span class="faq-icon">+</span></div>
+          <div class="faq-a">Open Test Webcam, choose your camera, click Test My Cam, and allow camera permission. The live preview, resolution, and FPS help confirm that the camera is ready for a video call.</div>
+        </div>
+
+        <div class="faq-row faq-item">
+          <div class="faq-q"><span>Can I test my webcam and microphone online?</span><span class="faq-icon">+</span></div>
+          <div class="faq-a">Yes. Test Pro uses browser permissions and local WebRTC APIs to check webcam video and microphone input without uploading your media.</div>
+        </div>
+
+        <div class="faq-row faq-item">
+          <div class="faq-q"><span>How can I check my internet connection quickly?</span><span class="faq-icon">+</span></div>
+          <div class="faq-a">Open Test Internet and click Check Connection. Test Pro reports whether the browser is online and measures the response time to the page.</div>
+        </div>
+
+        <div class="faq-row faq-item">
+          <div class="faq-q"><span>How do I test my mouse and clicks per second?</span><span class="faq-icon">+</span></div>
+          <div class="faq-a">Open Test Mouse and click inside the large mouse test area. It detects movement, left, middle, and right clicks, scroll wheel input, double-clicks, and calculates your clicks per second (CPS) over the last second.</div>
+        </div>
+
+        <div class="faq-row faq-item">
+          <div class="faq-q"><span>How do I test my left and right mouse buttons?</span><span class="faq-icon">+</span></div>
+          <div class="faq-a">Open Test Mouse and click in the test area. The left click test and right click test light up the matching button on the mouse illustration so you can verify both buttons.</div>
+        </div>
+
+        <div class="faq-row faq-item">
+          <div class="faq-q"><span>How do I test my mouse scroll wheel?</span><span class="faq-icon">+</span></div>
+          <div class="faq-a">Open Test Mouse and scroll inside the test area. The mouse wheel animates and the up or down direction indicator lights up to confirm scroll wheel input.</div>
+        </div>
+
+        <div class="faq-row faq-item">
+          <div class="faq-q"><span>How do I run a double-click test?</span><span class="faq-icon">+</span></div>
+          <div class="faq-a">Open Test Mouse and double-click inside the test area. The page reports when a double-click is detected.</div>
+        </div>
+
+      </div>
+    </div>
+
+    <footer>
+      <p>© 2026 Test Pro • Free, private, and secure browser hardware diagnostics.</p>
+    </footer>
+  </div>
+
+  <dialog id="feedback-dialog" class="feedback-dialog">
+    <form method="dialog" id="feedback-form">
+      <h2>Share your feedback</h2>
+      <p>Tell us what would make Test Pro more useful.</p>
+      <textarea id="feedback-text" placeholder="Write your feedback here..." aria-label="Feedback"></textarea>
+      <div class="dialog-actions"><button class="btn btn-light" value="cancel">Cancel</button><button id="feedback-send" class="btn" value="default">Send Feedback</button></div>
+    </form>
+  </dialog>
+
+  <script>
+    // ==========================================
+    // 1. TABS SYSTEM
+    // ==========================================
+    const tabs = document.querySelectorAll('.tab-btn');
+    const contents = document.querySelectorAll('.tab-content');
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        tabs.forEach(t => t.classList.remove('active'));
+        contents.forEach(c => c.classList.remove('active'));
+        tab.classList.add('active');
+        document.getElementById(tab.dataset.tab).classList.add('active');
+      });
+    });
+
+    document.getElementById('language-select').addEventListener('change', event => {
+      window.location.href = `Untitled-1.html?lang=${event.target.value}`;
+    });
+
+    const translations = {
+      ru: { lang: 'ru', title: 'Test Pro - онлайн-тест устройств', utility: 'Бесплатный инструмент в браузере', tagline: 'Все необходимое в одном месте', intro: 'Быстро проверьте каждое устройство прямо в браузере.', tabs: ['Тест камеры', 'Тест микрофона', 'Тест динамиков', 'Тест наушников', 'Тест интернета', 'Тест геймпада', 'Тест клавиатуры', 'Тест мыши'], feedback: 'Обратная связь' },
+      de: { lang: 'de', title: 'Test Pro - Online-Gerätetests', utility: 'Kostenloses Browser-Tool', tagline: 'Alles, was du brauchst, an einem Ort', intro: 'Prüfe jedes Gerät schnell und direkt im Browser.', tabs: ['Webcam testen', 'Mikrofon testen', 'Lautsprecher testen', 'Kopfhörer testen', 'Internet testen', 'Gamepad testen', 'Tastatur testen', 'Maus testen'], feedback: 'Feedback' },
+      zh: { lang: 'zh-CN', title: 'Test Pro - 在线设备测试', utility: '免费浏览器工具', tagline: '你需要的一切，尽在一处', intro: '直接在浏览器中快速检查你的所有设备。', tabs: ['摄像头测试', '麦克风测试', '音箱测试', '耳机测试', '网络测试', '游戏手柄测试', '键盘测试', '鼠标测试'], feedback: '反馈' },
+      ko: { lang: 'ko', title: 'Test Pro - 온라인 기기 테스트', utility: '무료 브라우저 도구', tagline: '필요한 모든 것을 한곳에서', intro: '브라우저에서 모든 기기를 빠르게 확인하세요.', tabs: ['웹캠 테스트', '마이크 테스트', '스피커 테스트', '헤드폰 테스트', '인터넷 테스트', '게임패드 테스트', '키보드 테스트', '마우스 테스트'], feedback: '피드백' },
+      ar: { lang: 'ar', title: 'Test Pro - اختبارات الأجهزة عبر الإنترنت', utility: 'أداة مجانية عبر المتصفح', tagline: 'كل ما تحتاجه في مكان واحد', intro: 'تحقق من جميع أجهزتك بسرعة عبر المتصفح.', tabs: ['اختبار الكاميرا', 'اختبار الميكروفون', 'اختبار مكبر الصوت', 'اختبار سماعات الرأس', 'اختبار الإنترنت', 'اختبار ذراع الألعاب', 'اختبار لوحة المفاتيح', 'اختبار الماوس'], feedback: 'ملاحظات' },
+      es: { lang: 'es', title: 'Test Pro - pruebas online de dispositivos', utility: 'Herramienta gratuita para el navegador', tagline: 'Todo lo que necesitas, en un solo lugar', intro: 'Comprueba todos tus dispositivos rápidamente desde el navegador.', tabs: ['Probar cámara', 'Probar micrófono', 'Probar altavoces', 'Probar auriculares', 'Probar internet', 'Probar gamepad', 'Probar teclado', 'Probar ratón'], feedback: 'Comentarios' },
+      uk: { lang: 'uk', title: 'Test Pro - онлайн-тести пристроїв', utility: 'Безкоштовний інструмент у браузері', tagline: 'Усе необхідне в одному місці', intro: 'Швидко перевіряйте всі пристрої прямо у браузері.', tabs: ['Тест вебкамери', 'Тест мікрофона', 'Тест динаміків', 'Тест навушників', 'Тест інтернету', 'Тест геймпада', 'Тест клавіатури', 'Тест миші'], feedback: 'Відгук' }
+    };
+    const selectedLanguage = new URLSearchParams(location.search).get('lang');
+    if (translations[selectedLanguage]) {
+      const translation = translations[selectedLanguage];
+      document.documentElement.lang = translation.lang;
+      document.title = translation.title;
+      document.querySelector('.nav-actions > div:first-child').textContent = translation.utility;
+      document.querySelector('.tagline').textContent = translation.tagline;
+      document.querySelector('header p:not(.tagline)').textContent = translation.intro;
+      document.querySelectorAll('.tab-btn').forEach((tab, index) => { tab.lastChild.textContent = translation.tabs[index]; });
+      document.getElementById('feedback-open').lastChild.textContent = ` ${translation.feedback}`;
+      document.getElementById('language-select').value = selectedLanguage;
+    }
+
+    // ==========================================
+    // 2. DEVICE LISTING
+    // ==========================================
+    const camSelect = document.getElementById('camera-select');
+    const micSelect = document.getElementById('mic-select');
+
+    async function listDevices() {
+      if (!navigator.mediaDevices || !navigator.mediaDevices.enumerateDevices) return;
+      try {
+        const devices = await navigator.mediaDevices.enumerateDevices();
+        camSelect.innerHTML = '<option value="">Default Camera</option>';
+        micSelect.innerHTML = '<option value="">Default Microphone</option>';
+
+        devices.forEach(d => {
+          const opt = document.createElement('option');
+          opt.value = d.deviceId;
+          if (d.kind === 'videoinput') {
+            opt.textContent = d.label || `Camera ${camSelect.length}`;
+            camSelect.appendChild(opt);
+          } else if (d.kind === 'audioinput') {
+            opt.textContent = d.label || `Microphone ${micSelect.length}`;
+            micSelect.appendChild(opt);
+          }
+        });
+      } catch (e) {}
+    }
+    if (navigator.mediaDevices) navigator.mediaDevices.ondevicechange = listDevices;
+    listDevices();
+
+    // ==========================================
+    // 3. WEBCAM CONTROLLER
+    // ==========================================
+    let camStream, fpsLoop;
+    const video = document.getElementById('webcam');
+    const startCamBtn = document.getElementById('start-cam');
+    const stopCamBtn = document.getElementById('stop-cam');
+    const mirrorBtn = document.getElementById('mirror-cam');
+    const snapBtn = document.getElementById('snap-cam');
+    const placeholder = document.getElementById('cam-placeholder');
+    const badgeRes = document.getElementById('badge-res');
+    const badgeFps = document.getElementById('badge-fps');
+    const camMsg = document.getElementById('cam-msg');
+
+    let fCount = 0, lastCheck = performance.now();
+    function runFps() {
+      fCount++;
+      const now = performance.now();
+      if (now - lastCheck >= 1000) {
+        badgeFps.textContent = `FPS: ${fCount}`;
+        fCount = 0;
+        lastCheck = now;
+      }
+      fpsLoop = requestAnimationFrame(runFps);
+    }
+
+    startCamBtn.addEventListener('click', async () => {
+      try {
+        const deviceId = camSelect.value ? { exact: camSelect.value } : undefined;
+        camStream = await navigator.mediaDevices.getUserMedia({
+          video: { deviceId, width: { ideal: 1920 }, height: { ideal: 1080 } }
+        });
+
+        video.srcObject = camStream;
+        video.style.display = 'block';
+        placeholder.style.display = 'none';
+
+        video.onloadedmetadata = () => {
+          badgeRes.style.display = 'block';
+          badgeFps.style.display = 'block';
+          badgeRes.textContent = `Resolution: ${video.videoWidth} x ${video.videoHeight}`;
+          runFps();
+          listDevices();
+        };
+
+        startCamBtn.style.display = 'none';
+        stopCamBtn.style.display = 'inline-flex';
+        mirrorBtn.style.display = 'inline-flex';
+        snapBtn.style.display = 'inline-flex';
+        camMsg.textContent = 'Camera is working properly.';
+      } catch (err) {
+        camMsg.textContent = 'Could not access webcam. Please allow permissions.';
+      }
+    });
+
+    stopCamBtn.addEventListener('click', () => {
+      if (camStream) camStream.getTracks().forEach(t => t.stop());
+      cancelAnimationFrame(fpsLoop);
+      video.style.display = 'none';
+      placeholder.style.display = 'block';
+      badgeRes.style.display = 'none';
+      badgeFps.style.display = 'none';
+      startCamBtn.style.display = 'inline-flex';
+      stopCamBtn.style.display = 'none';
+      mirrorBtn.style.display = 'none';
+      snapBtn.style.display = 'none';
+      camMsg.textContent = 'Webcam stopped.';
+    });
+
+    mirrorBtn.addEventListener('click', () => video.classList.toggle('mirrored'));
+
+    snapBtn.addEventListener('click', () => {
+      const c = document.createElement('canvas');
+      c.width = video.videoWidth;
+      c.height = video.videoHeight;
+      const ctx = c.getContext('2d');
+      if (video.classList.contains('mirrored')) {
+        ctx.translate(c.width, 0);
+        ctx.scale(-1, 1);
+      }
+      ctx.drawImage(video, 0, 0, c.width, c.height);
+      const a = document.createElement('a');
+      a.download = 'webcam-photo.png';
+      a.href = c.toDataURL('image/png');
+      a.click();
+    });
+
+    // ==========================================
+    // 4. MICROPHONE CONTROLLER
+    // ==========================================
+    let audioCtx, analyser, micStream, micAnim;
+    const micCanvas = document.getElementById('mic-canvas');
+    const mCtx = micCanvas.getContext('2d');
+    const meterFill = document.getElementById('meter-fill');
+    const startMicBtn = document.getElementById('start-mic');
+    const stopMicBtn = document.getElementById('stop-mic');
+    const micMsg = document.getElementById('mic-msg');
+
+    function drawScope() {
+      micAnim = requestAnimationFrame(drawScope);
+      const bufferLen = analyser.fftSize;
+      const data = new Uint8Array(bufferLen);
+      analyser.getByteTimeDomainData(data);
+
+      mCtx.fillStyle = '#0f172a';
+      mCtx.fillRect(0, 0, micCanvas.width, micCanvas.height);
+      mCtx.lineWidth = 2;
+      mCtx.strokeStyle = '#38bdf8';
+      mCtx.beginPath();
+
+      const sliceWidth = micCanvas.width / bufferLen;
+      let x = 0, peak = 0;
+
+      for (let i = 0; i < bufferLen; i++) {
+        const v = data[i] / 128.0;
+        const y = (v * micCanvas.height) / 2;
+        const diff = Math.abs(data[i] - 128);
+        if (diff > peak) peak = diff;
+        if (i === 0) mCtx.moveTo(x, y);
+        else mCtx.lineTo(x, y);
+        x += sliceWidth;
+      }
+      mCtx.lineTo(micCanvas.width, micCanvas.height / 2);
+      mCtx.stroke();
+
+      meterFill.style.width = Math.min(100, Math.round((peak / 128) * 160)) + '%';
+    }
+
+    startMicBtn.addEventListener('click', async () => {
+      try {
+        const deviceId = micSelect.value ? { exact: micSelect.value } : undefined;
+        micStream = await navigator.mediaDevices.getUserMedia({ audio: { deviceId } });
+        audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        analyser = audioCtx.createAnalyser();
+        analyser.fftSize = 2048;
+
+        const src = audioCtx.createMediaStreamSource(micStream);
+        src.connect(analyser);
+
+        micCanvas.width = micCanvas.offsetWidth;
+        micCanvas.height = micCanvas.offsetHeight;
+        drawScope();
+
+        startMicBtn.style.display = 'none';
+        stopMicBtn.style.display = 'inline-flex';
+        micMsg.textContent = 'Microphone active. Speak to test.';
+        listDevices();
+      } catch (err) {
+        micMsg.textContent = 'Microphone permission denied.';
+      }
+    });
+
+    stopMicBtn.addEventListener('click', () => {
+      if (micStream) micStream.getTracks().forEach(t => t.stop());
+      if (audioCtx) audioCtx.close();
+      cancelAnimationFrame(micAnim);
+      mCtx.clearRect(0, 0, micCanvas.width, micCanvas.height);
+      meterFill.style.width = '0%';
+      startMicBtn.style.display = 'inline-flex';
+      stopMicBtn.style.display = 'none';
+      micMsg.textContent = 'Microphone test stopped.';
+    });
+
+    // 5-Sec Echo
+    document.getElementById('echo-mic').addEventListener('click', async () => {
+      try {
+        const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+        const rec = new MediaRecorder(stream);
+        let chunks = [];
+        rec.ondataavailable = e => chunks.push(e.data);
+        rec.onstop = () => {
+          const audio = new Audio(window.URL.createObjectURL(new Blob(chunks)));
+          micMsg.textContent = 'Playing back recorded voice...';
+          audio.play();
+          audio.onended = () => micMsg.textContent = 'Playback test finished.';
+          stream.getTracks().forEach(t => t.stop());
+        };
+        rec.start();
+        micMsg.textContent = 'Recording 5 seconds... Speak now!';
+        setTimeout(() => rec.stop(), 5000);
+      } catch (e) {
+        micMsg.textContent = 'Could not start voice playback test.';
+      }
+    });
+
+    // ==========================================
+    // 5. SPEAKER TEST CONTROLLER
+    // ==========================================
+    const cardL = document.getElementById('card-left');
+    const cardR = document.getElementById('card-right');
+    const spkMsg = document.getElementById('speaker-msg');
+
+    function highlightCard(ch) {
+      cardL.classList.toggle('active', ch === 'L' || ch === 'both');
+      cardR.classList.toggle('active', ch === 'R' || ch === 'both');
+    }
+
+    function playTone(pan = 0, label = "Stereo") {
+      const ctx = new (window.AudioContext || window.webkitAudioContext)();
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+
+      osc.frequency.value = 440;
+      gain.gain.value = 0.2;
+
+      if (ctx.createStereoPanner) {
+        const panner = ctx.createStereoPanner();
+        panner.pan.value = pan;
+        osc.connect(panner);
+        panner.connect(gain);
+      } else {
+        osc.connect(gain);
+      }
+
+      gain.connect(ctx.destination);
+      osc.start();
+      highlightCard(pan === -1 ? 'L' : pan === 1 ? 'R' : 'both');
+      spkMsg.textContent = `Playing 440Hz tone on ${label}...`;
+
+      setTimeout(() => {
+        osc.stop();
+        ctx.close();
+        highlightCard('none');
+        spkMsg.textContent = `Completed ${label} test.`;
+      }, 1200);
+    }
+
+    document.getElementById('play-stereo').onclick = () => playTone(0, "Both Channels");
+    document.getElementById('play-left').onclick = () => playTone(-1, "Left Ear");
+    document.getElementById('play-right').onclick = () => playTone(1, "Right Ear");
+
+    document.getElementById('play-sweep').onclick = () => {
+      const ctx = new (window.AudioContext || window.webkitAudioContext)();
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      gain.gain.value = 0.2;
+      osc.frequency.setValueAtTime(20, ctx.currentTime);
+      osc.frequency.exponentialRampToValueAtTime(10000, ctx.currentTime + 3);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start();
+      highlightCard('both');
+      spkMsg.textContent = 'Running frequency sweep (20Hz - 10kHz)...';
+      setTimeout(() => {
+        osc.stop();
+        ctx.close();
+        highlightCard('none');
+        spkMsg.textContent = 'Frequency sweep completed.';
+      }, 3000);
+    };
+
+    // ==========================================
+    // 6. HEADPHONE TEST CONTROLLER
+    // ==========================================
+    const headphoneMsg = document.getElementById('headphone-msg');
+    function playHeadphoneTone(pan, label) {
+      const ctx = new (window.AudioContext || window.webkitAudioContext)();
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      const panner = ctx.createStereoPanner ? ctx.createStereoPanner() : null;
+      osc.frequency.value = 440;
+      gain.gain.value = 0.2;
+      if (panner) { panner.pan.value = pan; osc.connect(panner); panner.connect(gain); } else osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start();
+      headphoneMsg.textContent = `Playing ${label} channel...`;
+      setTimeout(() => { osc.stop(); ctx.close(); headphoneMsg.textContent = `${label} channel test completed.`; }, 1000);
+    }
+    document.getElementById('headphone-test').onclick = () => playHeadphoneTone(0, 'both');
+    document.getElementById('headphone-left').onclick = () => playHeadphoneTone(-1, 'left');
+    document.getElementById('headphone-right').onclick = () => playHeadphoneTone(1, 'right');
+
+    const headphoneStage = document.getElementById('headphone-stage');
+    const headphoneLevel = document.getElementById('headphone-level-fill');
+    const originalHeadphoneTone = playHeadphoneTone;
+    playHeadphoneTone = function(pan, label) {
+      originalHeadphoneTone(pan, label);
+      headphoneStage.classList.add('playing');
+      headphoneLevel.style.width = pan === 0 ? '76%' : '48%';
+      setTimeout(() => { headphoneStage.classList.remove('playing'); headphoneLevel.style.width = '8%'; }, 1000);
+    };
+
+    const feedbackDialog = document.getElementById('feedback-dialog');
+    document.getElementById('feedback-open').addEventListener('click', () => feedbackDialog.showModal());
+    document.getElementById('feedback-form').addEventListener('submit', event => {
+      event.preventDefault();
+      if (event.submitter && event.submitter.value === 'cancel') { feedbackDialog.close(); return; }
+      const feedbackText = document.getElementById('feedback-text');
+      feedbackText.value = '';
+      feedbackDialog.close();
+      document.getElementById('feedback-open').textContent = 'Thanks for the feedback';
+      setTimeout(() => document.getElementById('feedback-open').innerHTML = '<svg class="feedback-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 5.5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-7l-4.5 3v-3H5a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2Z"/><path d="M8 11h.01M12 11h.01M16 11h.01" stroke-width="3" stroke-linecap="round"/></svg> Feedback', 2500);
+    });
+
+    // ==========================================
+    // 7. INTERNET TEST CONTROLLER
+    // ==========================================
+    document.getElementById('internet-test').onclick = async () => {
+      const status = document.getElementById('internet-status');
+      const latency = document.getElementById('internet-latency');
+      const speed = document.getElementById('internet-speed');
+      const upload = document.getElementById('internet-upload');
+      const msg = document.getElementById('internet-msg');
+      const setStatus = state => {
+        status.className = `status-${state}`;
+        status.textContent = state === 'searching' ? 'Searching for connection...' : state === 'online' ? 'Online' : 'Offline';
+      };
+      const setSpeed = (element, value) => {
+        element.className = value < 5 ? 'speed-low' : value < 25 ? 'speed-medium' : 'speed-good';
+        element.textContent = `${value.toFixed(1)} Mbps`;
+      };
+      setStatus('searching');
+      latency.textContent = '--';
+      speed.className = '';
+      upload.className = '';
+      speed.textContent = '--';
+      upload.textContent = '--';
+      const started = performance.now();
+      try {
+        const response = await fetch(`https://www.gstatic.com/generate_204?test=${Date.now()}`, { cache: 'no-store', mode: 'no-cors' });
+        latency.textContent = `${Math.round(performance.now() - started)} ms`;
+        setStatus(navigator.onLine ? 'online' : 'offline');
+        try {
+          const downloadStarted = performance.now();
+          const downloadResponse = await fetch(`https://speed.cloudflare.com/__down?bytes=1000000&test=${Date.now()}`, { cache: 'no-store' });
+          const data = await downloadResponse.arrayBuffer();
+          const seconds = (performance.now() - downloadStarted) / 1000;
+          setSpeed(speed, Math.max(0.1, (data.byteLength * 8) / seconds / 1000000));
+          try {
+            const uploadSize = 500000;
+            const uploadData = new Uint8Array(uploadSize);
+            const uploadStarted = performance.now();
+            await fetch(`https://speed.cloudflare.com/__up?test=${Date.now()}`, { method: 'POST', body: uploadData, cache: 'no-store' });
+            const uploadSeconds = (performance.now() - uploadStarted) / 1000;
+            setSpeed(upload, Math.max(0.1, (uploadSize * 8) / uploadSeconds / 1000000));
+            msg.textContent = 'Connection, download, and upload speeds measured successfully.';
+          } catch (uploadError) {
+            msg.textContent = 'Connection and download measured. Upload speed is unavailable in this browser.';
+          }
+        } catch (speedError) {
+          msg.textContent = 'You are online. The speed estimate is unavailable in this browser.';
+        }
+      } catch (err) {
+        setStatus('offline');
+        latency.textContent = '--';
+        msg.textContent = 'The internet test endpoint could not be reached. Check your connection or browser permissions.';
+      }
+    };
+    window.addEventListener('online', () => {
+      const status = document.getElementById('internet-status');
+      status.className = 'status-online';
+      status.textContent = 'Online';
+    });
+    window.addEventListener('offline', () => {
+      const status = document.getElementById('internet-status');
+      status.className = 'status-offline';
+      status.textContent = 'Offline';
+    });
+
+    // ==========================================
+    // 8. GAMEPAD TEST CONTROLLER
+    // ==========================================
+    const gamepadStatus = document.getElementById('gamepad-status');
+    const gamepadDetails = document.getElementById('gamepad-details');
+    const gamepadMsg = document.getElementById('gamepad-msg');
+    function scanGamepads() {
+      const pads = navigator.getGamepads ? Array.from(navigator.getGamepads()).filter(Boolean) : [];
+      if (!pads.length) { gamepadStatus.textContent = 'No gamepad detected'; gamepadDetails.textContent = 'Connect a controller, then press any button.'; return; }
+      const pad = pads[0];
+      gamepadStatus.textContent = 'Gamepad connected';
+      gamepadDetails.textContent = `${pad.id.slice(0, 80)} • ${pad.buttons.length} buttons • ${pad.axes.length} axes`;
+    }
+    document.getElementById('gamepad-refresh').onclick = () => { scanGamepads(); gamepadMsg.textContent = 'Listening for live controller input...'; };
+    window.addEventListener('gamepadconnected', event => { scanGamepads(); gamepadMsg.textContent = `${event.gamepad.id.slice(0, 70)} connected.`; });
+    window.addEventListener('gamepaddisconnected', () => { scanGamepads(); gamepadMsg.textContent = 'Gamepad disconnected.'; });
+    setInterval(() => {
+      const pads = navigator.getGamepads ? Array.from(navigator.getGamepads()).filter(Boolean) : [];
+      const pressed = pads[0] && pads[0].buttons.findIndex(button => button.pressed);
+      if (pressed >= 0) gamepadMsg.textContent = `Button ${pressed + 1} is pressed.`;
+    }, 100);
+
+    // ==========================================
+    // 9. KEYBOARD TEST CONTROLLER
+    // ==========================================
+    const keyboardKeys = document.querySelectorAll('#keyboard-visual .key');
+    const lastKey = document.getElementById('last-key');
+    const lastCode = document.getElementById('last-code');
+    function updateKeyboard(event) {
+      if (['Tab', 'Space', 'Backspace', 'F5'].includes(event.code)) event.preventDefault();
+      keyboardKeys.forEach(key => {
+        if (key.dataset.code === event.code) {
+          key.classList.add('active');
+          key.classList.add('tested');
+        }
+      });
+      lastKey.textContent = event.key === ' ' ? 'Space' : event.key;
+      lastCode.textContent = event.code;
+    }
+    document.addEventListener('keydown', updateKeyboard, true);
+    document.addEventListener('keyup', event => {
+      keyboardKeys.forEach(key => {
+        if (key.dataset.code === event.code) key.classList.remove('active');
+      });
+    }, true);
+    keyboardKeys.forEach(key => {
+      key.addEventListener('mousedown', () => {
+        keyboardKeys.forEach(otherKey => otherKey.classList.remove('active'));
+        key.classList.add('active');
+        key.classList.add('tested');
+        lastKey.textContent = key.textContent;
+        lastCode.textContent = key.dataset.code;
+      });
+    });
+
+    // ==========================================
+    // 10. MOUSE TEST CONTROLLER
+    // ==========================================
+    const mouseZone = document.getElementById('mouse-zone');
+    const mouseCursor = document.getElementById('mouse-cursor');
+    const mouseMsg = document.getElementById('mouse-msg');
+    const mouseDevice = document.querySelector('.mouse-device');
+    const mouseLeftSurface = document.getElementById('mouse-left-surface');
+    const mouseRightSurface = document.getElementById('mouse-right-surface');
+    const mouseWheel = document.getElementById('mouse-wheel');
+    const scrollUp = document.getElementById('scroll-up');
+    const scrollDown = document.getElementById('scroll-down');
+    const mouseCps = document.getElementById('mouse-cps');
+    const mouseButtons = { 0: document.getElementById('mouse-left'), 1: document.getElementById('mouse-middle'), 2: document.getElementById('mouse-right') };
+    let leftClicks = 0;
+    let rightClicks = 0;
+    const clickTimes = [];
+    let mouseResetTimer;
+    let scrollResetTimer;
+    mouseZone.addEventListener('mousemove', event => {
+      const bounds = mouseZone.getBoundingClientRect();
+      mouseCursor.style.left = `${event.clientX - bounds.left}px`;
+      mouseCursor.style.top = `${event.clientY - bounds.top}px`;
+      mouseCursor.classList.add('visible');
+      document.getElementById('mouse-x').textContent = Math.round(event.clientX - bounds.left);
+      document.getElementById('mouse-y').textContent = Math.round(event.clientY - bounds.top);
+      mouseMsg.textContent = 'Mouse movement detected.';
+    });
+    mouseZone.addEventListener('mouseleave', () => mouseCursor.classList.remove('visible'));
+    mouseZone.addEventListener('mousedown', event => {
+      if (mouseButtons[event.button]) mouseButtons[event.button].classList.add('active');
+      mouseDevice.classList.add('pressed');
+      if (event.button === 0) {
+        mouseLeftSurface.classList.add('left-active');
+        document.getElementById('left-clicks').textContent = ++leftClicks;
+        clickTimes.push(performance.now());
+      }
+      if (event.button === 2) {
+        mouseRightSurface.classList.add('right-active');
+        document.getElementById('right-clicks').textContent = ++rightClicks;
+      }
+      mouseMsg.textContent = `${event.button === 0 ? 'Left' : event.button === 1 ? 'Middle' : 'Right'} button detected.`;
+    });
+    mouseZone.addEventListener('mouseup', event => {
+      if (mouseButtons[event.button]) mouseButtons[event.button].classList.remove('active');
+      if (event.button === 0) mouseLeftSurface.classList.remove('left-active');
+      if (event.button === 2) mouseRightSurface.classList.remove('right-active');
+      mouseDevice.classList.remove('pressed');
+    });
+    mouseZone.addEventListener('wheel', event => {
+      event.preventDefault();
+      mouseWheel.classList.remove('spinning');
+      void mouseWheel.offsetWidth;
+      mouseWheel.classList.add('spinning');
+      const scrollingDown = event.deltaY > 0;
+      scrollUp.classList.remove('active');
+      scrollDown.classList.remove('active');
+      (scrollingDown ? scrollDown : scrollUp).classList.add('active');
+      mouseMsg.textContent = scrollingDown ? 'Scroll wheel down detected.' : 'Scroll wheel up detected.';
+      clearTimeout(scrollResetTimer);
+      scrollResetTimer = setTimeout(() => { scrollUp.classList.remove('active'); scrollDown.classList.remove('active'); }, 700);
+    }, { passive: false });
+    setInterval(() => {
+      const now = performance.now();
+      while (clickTimes.length && now - clickTimes[0] > 1000) clickTimes.shift();
+      mouseCps.textContent = clickTimes.length.toFixed(1);
+    }, 100);
+    mouseZone.addEventListener('contextmenu', event => event.preventDefault());
+    mouseZone.addEventListener('dblclick', () => { mouseMsg.textContent = 'Double-click detected.'; });
+    mouseZone.addEventListener('mouseleave', () => {
+      clearTimeout(mouseResetTimer);
+      mouseResetTimer = setTimeout(() => { Object.values(mouseButtons).forEach(button => button.classList.remove('active')); mouseLeftSurface.classList.remove('left-active'); mouseRightSurface.classList.remove('right-active'); mouseDevice.classList.remove('pressed'); }, 150);
+    });
+
+    // Keyboard-focused search links open the keyboard test first.
+    const searchText = `${location.search} ${location.hash} ${document.referrer}`.toLowerCase();
+    if (searchText.includes('keyboard') || searchText.includes('typing')) {
+      const keyboardTab = document.querySelector('[data-tab="keyboard-tab"]');
+      if (keyboardTab) keyboardTab.click();
+    }
+
+    // ==========================================
+    // 11. ACCORDION FAQ CONTROLLER
+    // ==========================================
+    document.querySelectorAll('.faq-q').forEach(q => {
+      q.addEventListener('click', () => q.parentElement.classList.toggle('open'));
+    });
+  </script>
+</body>
+</html>
